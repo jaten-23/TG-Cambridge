@@ -10,16 +10,11 @@ using System.Windows.Forms;
 
 namespace TG_Cambridge
 {
-    public partial class frmRegister : Form
+    public partial class contactfrorm : UserControl
     {
-        public frmRegister()
+        public contactfrorm()
         {
             InitializeComponent();
-        }
-
-        private void frmRegister_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }
