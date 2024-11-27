@@ -10,16 +10,11 @@ using System.Windows.Forms;
 
 namespace TG_Cambridge
 {
-    public partial class placehire : UserControl
+    public partial class events : UserControl
     {
-        public placehire()
+        public events()
         {
             InitializeComponent();
-        }
-
-        private void placehire_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }

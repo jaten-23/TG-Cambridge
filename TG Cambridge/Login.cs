@@ -87,5 +87,10 @@ namespace TG_Cambridge
             CreateAccountForm frm3 = new CreateAccountForm();
             frm3.ShowDialog();
         }
+
+        private void txtUsername_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

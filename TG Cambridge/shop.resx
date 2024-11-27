@@ -1415,10 +1415,12 @@
 </value>
   </data>
   <data name="label1.Text" xml:space="preserve">
-    <value>Shopping for cultural items is a journey into the heart of traditions and craftsmanship. 
-It’s about discovering unique treasures, supporting artisans, and celebrating
- the diversity of cultures. 
-Each purchase tells a story, connecting you to the heritage and 
+    <value>Shopping for cultural items is a journey into the 
+heart of traditions and craftsmanship. 
+It’s about discovering unique treasures, supporting 
+artisans, and celebrating the diversity of cultures. 
+Each purchase tells a story, connecting you to
+ the heritage and 
 creativity of communities around the world.</value>
   </data>
   <data name="pictureBox2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
