@@ -1,6 +1,6 @@
 ﻿namespace TG_Cambridge
 {
-    partial class placehire
+    partial class workspace
     {
         /// <summary> 
         /// Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(placehire));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(workspace));
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
@@ -67,9 +67,9 @@
             this.label1.ForeColor = System.Drawing.Color.Maroon;
             this.label1.Location = new System.Drawing.Point(638, 19);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(439, 106);
+            this.label1.Size = new System.Drawing.Size(479, 106);
             this.label1.TabIndex = 2;
-            this.label1.Text = "Place Hire ";
+            this.label1.Text = "Work Space";
             this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // label2
@@ -118,7 +118,7 @@
             this.label4.TabIndex = 6;
             this.label4.Text = resources.GetString("label4.Text");
             // 
-            // placehire
+            // workspace
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -130,7 +130,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
-            this.Name = "placehire";
+            this.Name = "workspace";
             this.Size = new System.Drawing.Size(1274, 741);
             this.Load += new System.EventHandler(this.placehire_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

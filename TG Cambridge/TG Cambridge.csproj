@@ -55,6 +55,12 @@
     <Compile Include="CreateAccount.Designer.cs">
       <DependentUpon>CreateAccount.cs</DependentUpon>
     </Compile>
+    <Compile Include="createEvent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="createEvent.Designer.cs">
+      <DependentUpon>createEvent.cs</DependentUpon>
+    </Compile>
     <Compile Include="dashbform.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -74,11 +80,24 @@
       <DependentUpon>Login.cs</DependentUpon>
     </Compile>
     <Compile Include="LoginSuccessForm.cs" />
-    <Compile Include="placehire.cs">
+    <Compile Include="payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="payment.Designer.cs">
+      <DependentUpon>payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="upMembership.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="placehire.Designer.cs">
-      <DependentUpon>placehire.cs</DependentUpon>
+    <Compile Include="upMembership.Designer.cs">
+      <DependentUpon>upMembership.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Workspace.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include=".Designer.cs">
+      <DependentUpon>Workspace.cs</DependentUpon>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -109,6 +128,9 @@
     <EmbeddedResource Include="CreateAccount.resx">
       <DependentUpon>CreateAccount.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="createEvent.resx">
+      <DependentUpon>createEvent.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="dashbform.resx">
       <DependentUpon>dashbform.cs</DependentUpon>
     </EmbeddedResource>
@@ -118,8 +140,14 @@
     <EmbeddedResource Include="Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="placehire.resx">
-      <DependentUpon>placehire.cs</DependentUpon>
+    <EmbeddedResource Include="payment.resx">
+      <DependentUpon>payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="upMembership.resx">
+      <DependentUpon>upMembership.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Workspace.resx">
+      <DependentUpon>Workspace.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

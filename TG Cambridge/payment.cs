@@ -10,16 +10,11 @@ using System.Windows.Forms;
 
 namespace TG_Cambridge
 {
-    public partial class placehire : UserControl
+    public partial class payment : Form
     {
-        public placehire()
+        public payment()
         {
             InitializeComponent();
-        }
-
-        private void placehire_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }
