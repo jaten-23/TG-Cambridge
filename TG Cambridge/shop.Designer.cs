@@ -66,6 +66,7 @@
             this.label1.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.IndianRed;
             this.label1.Location = new System.Drawing.Point(417, 17);
+            this.label1.Location = new System.Drawing.Point(377, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(568, 217);
             this.label1.TabIndex = 1;

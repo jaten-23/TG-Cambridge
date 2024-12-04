@@ -40,7 +40,6 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel3 = new System.Windows.Forms.Panel();
-            this.label6 = new System.Windows.Forms.Label();
             this.btnMessage = new System.Windows.Forms.Button();
             this.btnmebershipt = new System.Windows.Forms.Button();
             this.btnInterest = new System.Windows.Forms.Button();
@@ -56,6 +55,7 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
             this.monthCalendar1 = new System.Windows.Forms.MonthCalendar();
+            this.label6 = new System.Windows.Forms.Label();
             this.panelMenu.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -368,7 +368,7 @@
             this.pictureBox2.TabIndex = 2;
             this.pictureBox2.TabStop = false;
             // 
-            // label1
+            // btnInterest
             // 
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
@@ -389,6 +389,156 @@
             this.monthCalendar1.TabIndex = 0;
             this.monthCalendar1.TitleBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.monthCalendar1.TitleForeColor = System.Drawing.Color.Red;
+            this.btnInterest.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.btnInterest.Font = new System.Drawing.Font("Arial Rounded MT Bold", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnInterest.ForeColor = System.Drawing.Color.Red;
+            this.btnInterest.Location = new System.Drawing.Point(12, 303);
+            this.btnInterest.Name = "btnInterest";
+            this.btnInterest.Size = new System.Drawing.Size(227, 65);
+            this.btnInterest.TabIndex = 12;
+            this.btnInterest.Text = "View Interested Events";
+            this.btnInterest.UseVisualStyleBackColor = false;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Red;
+            this.label5.Location = new System.Drawing.Point(598, 336);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(339, 32);
+            this.label5.TabIndex = 11;
+            this.label5.Text = "XYZ Event and Worksop\r\n";
+            // 
+            // btneve
+            // 
+            this.btneve.Font = new System.Drawing.Font("Arial Rounded MT Bold", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btneve.ForeColor = System.Drawing.Color.Red;
+            this.btneve.Location = new System.Drawing.Point(625, 470);
+            this.btneve.Name = "btneve";
+            this.btneve.Size = new System.Drawing.Size(113, 37);
+            this.btneve.TabIndex = 10;
+            this.btneve.Text = "View";
+            this.btneve.UseVisualStyleBackColor = true;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
+            this.pictureBox4.Location = new System.Drawing.Point(278, 303);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(314, 223);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox4.TabIndex = 9;
+            this.pictureBox4.TabStop = false;
+            // 
+            // btnnews
+            // 
+            this.btnnews.Font = new System.Drawing.Font("Arial Rounded MT Bold", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnnews.ForeColor = System.Drawing.Color.Red;
+            this.btnnews.Location = new System.Drawing.Point(1089, 563);
+            this.btnnews.Name = "btnnews";
+            this.btnnews.Size = new System.Drawing.Size(121, 51);
+            this.btnnews.TabIndex = 8;
+            this.btnnews.Text = "View";
+            this.btnnews.UseVisualStyleBackColor = true;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
+            this.pictureBox3.Location = new System.Drawing.Point(961, 353);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(393, 204);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox3.TabIndex = 7;
+            this.pictureBox3.TabStop = false;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Baskerville Old Face", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.Red;
+            this.label4.Location = new System.Drawing.Point(955, 303);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(389, 32);
+            this.label4.TabIndex = 6;
+            this.label4.Text = "What\'s Exciting we got Here...!\r\n";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.Black;
+            this.label3.Location = new System.Drawing.Point(305, 234);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(544, 32);
+            this.label3.TabIndex = 5;
+            this.label3.Text = "View Today\'s Events and Workshop....!\r\n";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.Black;
+            this.label2.Location = new System.Drawing.Point(292, 141);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(300, 32);
+            this.label2.TabIndex = 4;
+            this.label2.Text = "What\'s New Today..?";
+            // 
+            // btnCreateEvent
+            // 
+            this.btnCreateEvent.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.btnCreateEvent.Font = new System.Drawing.Font("Arial Rounded MT Bold", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCreateEvent.ForeColor = System.Drawing.Color.Red;
+            this.btnCreateEvent.Location = new System.Drawing.Point(12, 222);
+            this.btnCreateEvent.Name = "btnCreateEvent";
+            this.btnCreateEvent.Size = new System.Drawing.Size(227, 44);
+            this.btnCreateEvent.TabIndex = 3;
+            this.btnCreateEvent.Text = "Create Event";
+            this.btnCreateEvent.UseVisualStyleBackColor = false;
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
+            this.pictureBox2.Location = new System.Drawing.Point(913, 0);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(471, 289);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox2.TabIndex = 2;
+            this.pictureBox2.TabStop = false;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Arial Rounded MT Bold", 48F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Red;
+            this.label1.Location = new System.Drawing.Point(295, 19);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(500, 93);
+            this.label1.TabIndex = 1;
+            this.label1.Text = "Welcome....";
+            // 
+            // monthCalendar1
+            // 
+            this.monthCalendar1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.monthCalendar1.ForeColor = System.Drawing.Color.Red;
+            this.monthCalendar1.Location = new System.Drawing.Point(3, 3);
+            this.monthCalendar1.Name = "monthCalendar1";
+            this.monthCalendar1.TabIndex = 0;
+            this.monthCalendar1.TitleBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.monthCalendar1.TitleForeColor = System.Drawing.Color.Red;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(598, 402);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(247, 32);
+            this.label6.TabIndex = 15;
+            this.label6.Text = "Event Info..... etc\r\n";
             // 
             // dashbform
             // 
@@ -396,6 +546,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.PapayaWhip;
             this.ClientSize = new System.Drawing.Size(1407, 803);
+            this.ClientSize = new System.Drawing.Size(1384, 803);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panelMenu);
             this.Name = "dashbform";

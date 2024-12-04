@@ -132,6 +132,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Name = "workspace";
             this.Size = new System.Drawing.Size(1232, 720);
+            this.Size = new System.Drawing.Size(1274, 741);
             this.Load += new System.EventHandler(this.placehire_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

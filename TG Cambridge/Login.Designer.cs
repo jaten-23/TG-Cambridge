@@ -132,13 +132,14 @@ namespace TG_Cambridge
             // linkFpassword
             // 
             this.linkFpassword.AutoSize = true;
-            this.linkFpassword.Font = new System.Drawing.Font("Nirmala UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.linkFpassword.Location = new System.Drawing.Point(804, 390);
+            this.linkFpassword.Font = new System.Drawing.Font("Nirmala UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.linkFpassword.LinkColor = System.Drawing.Color.Blue;
+            this.linkFpassword.Location = new System.Drawing.Point(804, 378);
             this.linkFpassword.Name = "linkFpassword";
-            this.linkFpassword.Size = new System.Drawing.Size(134, 20);
-            this.linkFpassword.TabIndex = 10;
+            this.linkFpassword.Size = new System.Drawing.Size(143, 23);
+            this.linkFpassword.TabIndex = 11;
             this.linkFpassword.TabStop = true;
-            this.linkFpassword.Text = "Forgot   Password?";
+            this.linkFpassword.Text = "Forgot Password?";
             this.linkFpassword.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkFpassword_LinkClicked_1);
             // 
             // linkAdmin
@@ -146,7 +147,7 @@ namespace TG_Cambridge
             this.linkAdmin.AutoSize = true;
             this.linkAdmin.Font = new System.Drawing.Font("Nirmala UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.linkAdmin.LinkColor = System.Drawing.Color.Red;
-            this.linkAdmin.Location = new System.Drawing.Point(776, 639);
+            this.linkAdmin.Location = new System.Drawing.Point(776, 653);
             this.linkAdmin.Name = "linkAdmin";
             this.linkAdmin.Size = new System.Drawing.Size(128, 46);
             this.linkAdmin.TabIndex = 11;
@@ -216,7 +217,7 @@ namespace TG_Cambridge
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1263, 694);
+            this.ClientSize = new System.Drawing.Size(1239, 695);
             this.Controls.Add(this.btnguest);
             this.Controls.Add(this.btnCreate);
             this.Controls.Add(this.pictureBox1);
