@@ -21,5 +21,10 @@ namespace TG_Cambridge
         {
 
         }
+
+        private void vfEmail_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

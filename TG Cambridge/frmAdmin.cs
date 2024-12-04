@@ -16,5 +16,10 @@ namespace TG_Cambridge
         {
             InitializeComponent();
         }
+
+        private void frmAdmin_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

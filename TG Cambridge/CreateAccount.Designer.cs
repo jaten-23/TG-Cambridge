@@ -43,17 +43,17 @@
             this.label10 = new System.Windows.Forms.Label();
             this.label11 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
-            this.txtFname = new System.Windows.Forms.TextBox();
-            this.txtLname = new System.Windows.Forms.TextBox();
+            this.txtFName = new System.Windows.Forms.TextBox();
+            this.txtLName = new System.Windows.Forms.TextBox();
             this.cboGender = new System.Windows.Forms.ComboBox();
             this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.txtUsername = new System.Windows.Forms.TextBox();
             this.txtPassword = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtCPassword = new System.Windows.Forms.TextBox();
             this.txtAddress = new System.Windows.Forms.TextBox();
             this.txtPostcode = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.txtCity = new System.Windows.Forms.TextBox();
             this.label13 = new System.Windows.Forms.Label();
             this.btnBlogin = new System.Windows.Forms.Button();
             this.btnCreateAccount = new System.Windows.Forms.Button();
@@ -67,7 +67,7 @@
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(-1, 1);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(535, 351);
+            this.pictureBox1.Size = new System.Drawing.Size(547, 360);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -76,9 +76,9 @@
             // 
             this.pictureBox2.BackColor = System.Drawing.Color.White;
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(-1, 347);
+            this.pictureBox2.Location = new System.Drawing.Point(-1, 358);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(535, 414);
+            this.pictureBox2.Size = new System.Drawing.Size(547, 427);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 1;
             this.pictureBox2.TabStop = false;
@@ -86,11 +86,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Nirmala UI", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Nirmala UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Red;
             this.label1.Location = new System.Drawing.Point(564, 36);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(765, 54);
+            this.label1.Size = new System.Drawing.Size(756, 50);
             this.label1.TabIndex = 2;
             this.label1.Text = "Create an Account . Please fill in all details";
             // 
@@ -215,29 +215,30 @@
             this.label12.TabIndex = 13;
             this.label12.Text = "City";
             // 
-            // txtFname
+            // txtFName
             // 
-            this.txtFname.BackColor = System.Drawing.Color.White;
-            this.txtFname.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtFname.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFname.Location = new System.Drawing.Point(797, 109);
-            this.txtFname.MaxLength = 30;
-            this.txtFname.Multiline = true;
-            this.txtFname.Name = "txtFname";
-            this.txtFname.Size = new System.Drawing.Size(311, 34);
-            this.txtFname.TabIndex = 2;
+            this.txtFName.BackColor = System.Drawing.Color.White;
+            this.txtFName.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtFName.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtFName.Location = new System.Drawing.Point(797, 109);
+            this.txtFName.MaxLength = 30;
+            this.txtFName.Multiline = true;
+            this.txtFName.Name = "txtFName";
+            this.txtFName.Size = new System.Drawing.Size(311, 34);
+            this.txtFName.TabIndex = 2;
+            this.txtFName.TextChanged += new System.EventHandler(this.txtFname_TextChanged);
             // 
-            // txtLname
+            // txtLName
             // 
-            this.txtLname.BackColor = System.Drawing.Color.White;
-            this.txtLname.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtLname.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtLname.Location = new System.Drawing.Point(797, 168);
-            this.txtLname.MaxLength = 30;
-            this.txtLname.Multiline = true;
-            this.txtLname.Name = "txtLname";
-            this.txtLname.Size = new System.Drawing.Size(311, 34);
-            this.txtLname.TabIndex = 2;
+            this.txtLName.BackColor = System.Drawing.Color.White;
+            this.txtLName.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtLName.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtLName.Location = new System.Drawing.Point(797, 168);
+            this.txtLName.MaxLength = 30;
+            this.txtLName.Multiline = true;
+            this.txtLName.Name = "txtLName";
+            this.txtLName.Size = new System.Drawing.Size(311, 34);
+            this.txtLName.TabIndex = 2;
             // 
             // cboGender
             // 
@@ -295,17 +296,18 @@
             this.txtPassword.Size = new System.Drawing.Size(311, 34);
             this.txtPassword.TabIndex = 6;
             // 
-            // textBox1
+            // txtCPassword
             // 
-            this.textBox1.BackColor = System.Drawing.Color.White;
-            this.textBox1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox1.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(861, 511);
-            this.textBox1.MaxLength = 50;
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(311, 34);
-            this.textBox1.TabIndex = 7;
+            this.txtCPassword.BackColor = System.Drawing.Color.White;
+            this.txtCPassword.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtCPassword.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtCPassword.Location = new System.Drawing.Point(861, 511);
+            this.txtCPassword.MaxLength = 50;
+            this.txtCPassword.Multiline = true;
+            this.txtCPassword.Name = "txtCPassword";
+            this.txtCPassword.Size = new System.Drawing.Size(311, 34);
+            this.txtCPassword.TabIndex = 7;
+            this.txtCPassword.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // txtAddress
             // 
@@ -331,17 +333,17 @@
             this.txtPostcode.Size = new System.Drawing.Size(182, 34);
             this.txtPostcode.TabIndex = 0;
             // 
-            // textBox2
+            // txtCity
             // 
-            this.textBox2.BackColor = System.Drawing.Color.White;
-            this.textBox2.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox2.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox2.Location = new System.Drawing.Point(1003, 637);
-            this.textBox2.MaxLength = 20;
-            this.textBox2.Multiline = true;
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(182, 34);
-            this.textBox2.TabIndex = 8;
+            this.txtCity.BackColor = System.Drawing.Color.White;
+            this.txtCity.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtCity.Font = new System.Drawing.Font("Nirmala UI", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtCity.Location = new System.Drawing.Point(1003, 637);
+            this.txtCity.MaxLength = 20;
+            this.txtCity.Multiline = true;
+            this.txtCity.Name = "txtCity";
+            this.txtCity.Size = new System.Drawing.Size(182, 34);
+            this.txtCity.TabIndex = 8;
             // 
             // label13
             // 
@@ -383,21 +385,21 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.PapayaWhip;
-            this.ClientSize = new System.Drawing.Size(1338, 759);
+            this.ClientSize = new System.Drawing.Size(1374, 784);
             this.Controls.Add(this.btnCreateAccount);
             this.Controls.Add(this.btnBlogin);
             this.Controls.Add(this.label13);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.txtCity);
             this.Controls.Add(this.txtPostcode);
             this.Controls.Add(this.txtAddress);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtCPassword);
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.txtUsername);
             this.Controls.Add(this.txtEmail);
             this.Controls.Add(this.dateTimePicker1);
             this.Controls.Add(this.cboGender);
-            this.Controls.Add(this.txtLname);
-            this.Controls.Add(this.txtFname);
+            this.Controls.Add(this.txtLName);
+            this.Controls.Add(this.txtFName);
             this.Controls.Add(this.label12);
             this.Controls.Add(this.label11);
             this.Controls.Add(this.label10);
@@ -413,7 +415,9 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
             this.Name = "CreateAccountForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Create an Account";
+            this.Load += new System.EventHandler(this.CreateAccountForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
@@ -437,17 +441,17 @@
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.TextBox txtFname;
-        private System.Windows.Forms.TextBox txtLname;
+        private System.Windows.Forms.TextBox txtFName;
+        private System.Windows.Forms.TextBox txtLName;
         private System.Windows.Forms.ComboBox cboGender;
         private System.Windows.Forms.DateTimePicker dateTimePicker1;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.TextBox txtUsername;
         private System.Windows.Forms.TextBox txtPassword;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtCPassword;
         private System.Windows.Forms.TextBox txtAddress;
         private System.Windows.Forms.TextBox txtPostcode;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox txtCity;
         private System.Windows.Forms.Label label13;
         private System.Windows.Forms.Button btnBlogin;
         private System.Windows.Forms.Button btnCreateAccount;

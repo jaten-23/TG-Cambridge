@@ -79,7 +79,7 @@
             this.panelMenu.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelMenu.Location = new System.Drawing.Point(0, 0);
             this.panelMenu.Name = "panelMenu";
-            this.panelMenu.Size = new System.Drawing.Size(1384, 183);
+            this.panelMenu.Size = new System.Drawing.Size(1407, 183);
             this.panelMenu.TabIndex = 0;
             this.panelMenu.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint_1);
             // 
@@ -209,7 +209,7 @@
             this.panel3.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel3.Location = new System.Drawing.Point(0, 183);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1384, 620);
+            this.panel3.Size = new System.Drawing.Size(1407, 620);
             this.panel3.TabIndex = 1;
             this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
@@ -329,7 +329,7 @@
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.Black;
-            this.label3.Location = new System.Drawing.Point(301, 222);
+            this.label3.Location = new System.Drawing.Point(339, 234);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(544, 32);
             this.label3.TabIndex = 5;
@@ -340,7 +340,7 @@
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial Rounded MT Bold", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(292, 141);
+            this.label2.Location = new System.Drawing.Point(353, 145);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(300, 32);
             this.label2.TabIndex = 4;
@@ -351,7 +351,7 @@
             this.btnCreateEvent.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnCreateEvent.Font = new System.Drawing.Font("Arial Rounded MT Bold", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCreateEvent.ForeColor = System.Drawing.Color.Red;
-            this.btnCreateEvent.Location = new System.Drawing.Point(12, 222);
+            this.btnCreateEvent.Location = new System.Drawing.Point(12, 234);
             this.btnCreateEvent.Name = "btnCreateEvent";
             this.btnCreateEvent.Size = new System.Drawing.Size(227, 44);
             this.btnCreateEvent.TabIndex = 3;
@@ -361,7 +361,7 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(913, 0);
+            this.pictureBox2.Location = new System.Drawing.Point(933, 3);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(471, 289);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -374,7 +374,7 @@
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Arial Rounded MT Bold", 48F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(295, 19);
+            this.label1.Location = new System.Drawing.Point(329, 23);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(500, 93);
             this.label1.TabIndex = 1;
@@ -384,7 +384,7 @@
             // 
             this.monthCalendar1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
             this.monthCalendar1.ForeColor = System.Drawing.Color.Red;
-            this.monthCalendar1.Location = new System.Drawing.Point(3, 3);
+            this.monthCalendar1.Location = new System.Drawing.Point(3, 0);
             this.monthCalendar1.Name = "monthCalendar1";
             this.monthCalendar1.TabIndex = 0;
             this.monthCalendar1.TitleBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
@@ -395,7 +395,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.PapayaWhip;
-            this.ClientSize = new System.Drawing.Size(1384, 803);
+            this.ClientSize = new System.Drawing.Size(1407, 803);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panelMenu);
             this.Name = "dashbform";

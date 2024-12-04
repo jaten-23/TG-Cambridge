@@ -11,86 +11,132 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using MySql.Data.MySqlClient;
 
-
 namespace TG_Cambridge
 {
     public partial class LoginForm : Form
+
     {
         MySqlConnection connection = new MySqlConnection("datasource=localhost;port=3306;username=root;password=");
         MySqlCommand command;
         MySqlDataReader mdr;
-        private object dateTimePicker1;
 
         public LoginForm()
         {
             InitializeComponent();
         }
 
-        private void Login_Load(object sender, EventArgs e)
+        private void LoginForm_Load(object sender, EventArgs e)
         {
-
+            // Any initialization logic can go here
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void checPassword_CheckedChanged(object sender, EventArgs e)
+        {
+            // Toggle password visibility
+            txtPassword.UseSystemPasswordChar = !checkPassword.Checked;
+        }
+
+        private void btnLogin_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrEmpty(txtUsername.Text) || string.IsNullOrEmpty(txtPassword.Text))
             {
-                MessageBox.Show("Please input Username and Password", "Error");
+                MessageBox.Show("Please input both Username and Password", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
             }
 
-            else
+            try
             {
                 connection.Open();
-                string selectQuery = "SELECT * FROM loginform.userinfo WHERE Username = '" + txtUsername.Text + "' AND Password = '" + txtPassword.Text + "';";
-                command = new MySqlCommand(selectQuery, connection);
+                string query = "SELECT * FROM loginform.userinfo WHERE Username = @username AND Password = @password;";
+                command = new MySqlCommand(query, connection);
+                command.Parameters.AddWithValue("@username", txtUsername.Text);
+                command.Parameters.AddWithValue("@password", txtPassword.Text);
+
                 mdr = command.ExecuteReader();
                 if (mdr.Read())
                 {
-                    string MyConnection2 = "datasource=localhost;port=3306;username=root;password=";
-                    string Query = "update loginform.userinfo set LastLogin='" + dateTimePicker1.Value + "' where Username='" + txtUsername.Text + "';";
-                    MySqlConnection MyConn2 = new MySqlConnection(MyConnection2);
+                    // Login successful
+                    DateTime lastLoginTime = DateTime.Now;
 
-                    MySqlCommand MyCommand2 = new MySqlCommand(Query, MyConn2);
-                    MySqlDataReader MyReader2;
-                    MyConn2.Open();
-                    MyReader2 = MyCommand2.ExecuteReader();
-                    while (MyReader2.Read())
-                    {
-                    }
-                    MyConn2.Close();
+                    connection.Close(); // Close current reader and connection before proceeding
+                    connection.Open();
 
-                    MessageBox.Show("Login Successful!");
+                    // Update LastLogin
+                    string updateQuery = "UPDATE loginform.userinfo SET LastLogin = @lastLogin WHERE Username = @username;";
+                    MySqlCommand updateCommand = new MySqlCommand(updateQuery, connection);
+                    updateCommand.Parameters.AddWithValue("@lastLogin", lastLoginTime);
+                    updateCommand.Parameters.AddWithValue("@username", txtUsername.Text);
+                    updateCommand.ExecuteNonQuery();
+
+                    MessageBox.Show("Login Successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     this.Hide();
-                    LoginSuccessForm frm2 = new LoginSuccessForm();
-                    frm2.ShowDialog();
 
+                    // Open the dashboard
+                    dashbform dashboard = new dashbform();
+                    dashboard.ShowDialog();
+
+                    this.Close();
                 }
                 else
                 {
-
-                    MessageBox.Show("Incorrect Login Information! Try again.");
+                    MessageBox.Show("Incorrect Username or Password!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
-
-                connection.Close();
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"An error occurred: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-
-        private void button2_Click(object sender, EventArgs e)
-        {
-          
-
+            finally
+            {
+                if (connection.State == System.Data.ConnectionState.Open)
+                {
+                    connection.Close();
+                }
+            }
         }
 
-        private void label3_Click(object sender, EventArgs e)
+        private void btnCreate_Click(object sender, EventArgs e)
         {
+            // Open the Create Account Form
             this.Hide();
-            CreateAccountForm frm3 = new CreateAccountForm();
-            frm3.ShowDialog();
+            CreateAccountForm createAccountForm = new CreateAccountForm();
+            createAccountForm.ShowDialog();
+            this.Show();
         }
 
-        private void txtUsername_TextChanged(object sender, EventArgs e)
+        
+
+        
+
+        private void btnguest_Click(object sender, EventArgs e)
         {
+            // Open the dashboard directly for guest users
+            MessageBox.Show("Guest Login Successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            this.Hide();
+            dashbform dashboard = new dashbform();
+            dashboard.ShowDialog();
+            this.Close();
+        }
+            private void btnClear_Click(object sender, EventArgs e)
+            {
+                txtUsername.Text = string.Empty; // Clear the username field
+                txtPassword.Text = string.Empty; // Clear the password field
+            }
+
+        private void linkFpassword_LinkClicked_1(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            // Open the Forgot Password Form
+            vfEmail forgotPasswordForm = new vfEmail();
+            forgotPasswordForm.ShowDialog();
+        }
+
+        private void linkAdmin_LinkClicked_1(object sender, LinkLabelLinkClickedEventArgs e)
+        { 
+            // Open the Admin Login Form
+            frmAdmin adminLoginForm = new frmAdmin();
+            adminLoginForm.ShowDialog();
 
         }
     }
-}
+    }
+

@@ -169,6 +169,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Name = "frmAdmin";
             this.Text = "Admin Login";
+            this.Load += new System.EventHandler(this.frmAdmin_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);

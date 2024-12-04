@@ -49,6 +49,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Admindashcs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admindashcs.Designer.cs">
+      <DependentUpon>Admindashcs.cs</DependentUpon>
+    </Compile>
     <Compile Include="CreateAccount.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -137,6 +143,9 @@
     <Compile Include="vfEmail2.Designer.cs">
       <DependentUpon>vfEmail2.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Admindashcs.resx">
+      <DependentUpon>Admindashcs.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="CreateAccount.resx">
       <DependentUpon>CreateAccount.cs</DependentUpon>
     </EmbeddedResource>
